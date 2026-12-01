@@ -1,25 +1,38 @@
+
 # Virtual environment
 .venv/
 venv/
 env/
 
-# Python
+# Python cache files
 __pycache__/
 *.py[cod]
 *.pyo
 
-# Environment variables
+# Environment variables and secrets
 .env
 .env.*
 !.env.example
 
-# Data files
+# Ignore data folders by default
+# Allow CSV, Excel, JSON and Parquet practice datasets
+# Keep database files excluded
 data/*
-!data/.gitkeep
-*.csv
-*.xlsx
-*.json
-*.parquet
+!data/
+!data/**/*.csv
+!data/**/*.xlsx
+!data/**/*.json
+!data/**/*.parquet
+!data/**/
+
+output/*
+!output/
+!output/**/*.csv
+!output/**/*.xlsx
+!output/**/*.json
+!output/**/*.parquet
+!output/**/
+
 *.db
 
 # IDE

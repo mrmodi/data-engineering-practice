@@ -1,0 +1,26 @@
+customer_id,customer_name,age,gender,city,subscription,monthly_charges,tenure_months,payment_method,contract_type,churn
+1001,Amit,28,Male,Surat,Premium,1200,24,UPI,Yearly,No
+1002,Priya,32,Female,Mumbai,Standard,800,12,Credit Card,Monthly,Yes
+1003,Rahul,25,Male,Ahmedabad,Basic,500,6,UPI,Monthly,No
+1004,Neha,29,Female,Surat,Premium,1200,36,Debit Card,Yearly,No
+1005,Karan,35,Male,Pune,Standard,800,18,Credit Card,Yearly,Yes
+1006,Meena,27,Female,Vadodara,Basic,500,8,UPI,Monthly,No
+1007,Arjun,31,Male,Mumbai,Premium,1200,30,Debit Card,Yearly,No
+1008,Riya,24,Female,Surat,Standard,800,5,UPI,Monthly,Yes
+1009,Vikram,40,Male,Ahmedabad,Premium,1200,48,Credit Card,Yearly,No
+1010,Anjali,33,Female,Pune,Basic,500,15,Debit Card,Monthly,No
+1011,Rohit,29,Male,Mumbai,Standard,800,10,UPI,Monthly,Yes
+1012,Simran,26,Female,Vadodara,Premium,1200,20,Credit Card,Yearly,No
+1013,Jay,abc,Male,Surat,Basic,500,9,UPI,Monthly,No
+1014,,30,Female,Mumbai,Standard,800,14,Credit Card,Yearly,Yes
+1015,Manish,38,Male,Ahmedabad,Premium,,42,Debit Card,Yearly,No
+1016,Divya,28,Female,Pune,Gold,1000,11,UPI,Monthly,Yes
+1017,Akash,22,Male,Surat,Basic,500,4,UPI,Monthly,No
+1018,Komal,34,Female,Vadodara,Standard,800,25,Credit Card,Yearly,No
+1019,Suresh,45,Male,Mumbai,Premium,1200,60,Debit Card,Yearly,Yes
+1020,Pooja,27,Female,Surat,Basic,500,7,UPI,Monthly,No
+1005,Karan,35,Male,Pune,Standard,800,18,Credit Card,Yearly,Yes
+1021,Deepak,150,Male,Ahmedabad,Premium,1200,32,Debit Card,Yearly,No
+1022,isha,23,Female,Mumbai,Standard,800,13,Credit Card,Monthly,Yes
+1023,Varun,30,Male,Pune,Basic,500,16,UPI,Yearly,No
+1024,Shreya,29,Female,Surat,Premium,1200,28,Credit Card,Yearly,No
