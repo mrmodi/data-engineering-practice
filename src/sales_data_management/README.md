@@ -28,15 +28,7 @@ The project processes sales data using Python functions, dictionaries, lists, lo
 - **Dictionary Methods:** `.items()`, `.values()`
 - **List Methods:** `.append()`
 
-## Project Structure
 
-```text
-sales-data-management/
-│
-├── sales_report.py
-│
-└── README.md
-```
 
 ## Features
 
