@@ -1,27 +1,49 @@
 # Random User Data Fetcher
 
+A Python-based API integration project developed as part of my structured Data Engineering learning roadmap.
+
 ## Project Overview
 
-This is a beginner-friendly Python API project that fetches random user information from a public API.
+This project demonstrates the fundamentals of API-based data ingestion using Python, REST APIs and JSON.
 
-The program sends an HTTP GET request to the FreeAPI endpoint, processes the JSON response, and displays the user's username and country.
+The program sends an HTTP GET request to the FreeAPI endpoint, processes the JSON response, extracts relevant user information and displays the user's username and country.
+
+The objective is to understand how Python applications communicate with external data sources, process structured API responses and handle basic execution errors.
 
 ## Technologies Used
 
-- **Python** – Programming language
-- **Requests** – To send HTTP requests to the API
-- **JSON** – To work with API response data
-- **FreeAPI** – Public random user API
+| Technology | Purpose |
+|---|---|
+| Python | Programming and data processing |
+| Requests | Sending HTTP requests |
+| REST API | Retrieving external data |
+| JSON | Processing structured API responses |
+| FreeAPI | Public random user data source |
 
 ## Project Features
 
-- Fetches random user information from an API.
-- Sends GET requests using the Python Requests library.
-- Converts the API response into JSON data.
-- Extracts the username from the response.
-- Extracts the user's country.
-- Checks whether the API response was successful.
-- Handles exceptions using `try-except`.
+- Fetch random user information from a public API.
+- Send HTTP GET requests using the Python Requests library.
+- Parse JSON responses into Python data structures.
+- Check the API response success indicator.
+- Extract information from nested dictionaries.
+- Retrieve the username and country.
+- Return extracted values using reusable Python functions.
+- Handle execution exceptions using try-except.
+- Display extracted user information in the terminal.
+
+## Data Processing Workflow
+
+```mermaid
+flowchart TD
+    A[FreeAPI Endpoint] --> B[HTTP GET Request]
+    B --> C[JSON Response]
+    C --> D{Successful Response?}
+    D -->|Yes| E[Extract User Information]
+    D -->|No| F[Handle Error]
+    E --> G[Extract Username and Country]
+    G --> H[Display Results]
+```
 
 ## Project Structure
 
@@ -32,29 +54,70 @@ freeapi-users/
 └── README.md
 ```
 
+| File | Description |
+|---|---|
+| freeapiusers.py | API request, JSON processing, data extraction and exception handling |
+| README.md | Project documentation and execution instructions |
+
 ## Installation and Setup
 
-### 1. Clone the repository
+### Prerequisites
+
+- Python 3.10 or a compatible version
+- Git
+- Internet connection
+
+### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/mrmodi/data-engineering-practice.git
 ```
 
-### 2. Navigate to the project folder
+### 2. Navigate to the Repository
 
 ```bash
-cd freeapi-users
+cd data-engineering-practice
 ```
 
-### 3. Install the required library
+### 3. Create a Virtual Environment
 
 ```bash
-pip install requests
+python -m venv .venv
 ```
+
+### 4. Activate the Virtual Environment
+
+Windows PowerShell:
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+Linux or macOS:
+
+```bash
+source .venv/bin/activate
+```
+
+### 5. Install Dependencies
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+Alternatively, install only the dependency required for this project:
+
+```bash
+python -m pip install requests
+```
+
+### 6. Navigate to the Project Directory
+
+Locate and navigate to the freeapi-users project directory within the repository.
 
 ## How to Run
 
-Execute the following command in your terminal:
+Execute the following command from the project directory:
 
 ```bash
 python freeapiusers.py
@@ -67,39 +130,92 @@ Username is :  random_username
 Country name is : United States
 ```
 
-*Note: The actual username and country will vary because the API returns random user data.*
+The actual username and country will vary because the API returns random user information.
 
 ## How the Project Works
 
-1. The program sends a GET request to the FreeAPI endpoint.
-2. The API returns user information in JSON format.
-3. The program checks whether the response is successful.
-4. It extracts the username from `login`.
-5. It extracts the country from `location`.
-6. The function returns both values.
-7. The main function displays the username and country.
+### 1. API Request
 
-## Key Python Concepts Practiced
+The program sends an HTTP GET request to the FreeAPI random user endpoint using the Requests library.
+
+### 2. JSON Response Processing
+
+The API returns structured user information in JSON format. The response is parsed into Python data structures for further processing.
+
+### 3. Response Validation
+
+The program checks the API response success indicator before extracting user information.
+
+### 4. Data Extraction
+
+The required information is extracted from nested dictionaries.
+
+| Required Information | JSON Field |
+|---|---|
+| Username | login → username |
+| Country | location → country |
+
+### 5. Return Extracted Data
+
+The function returns the extracted username and country to the calling function.
+
+### 6. Display Results
+
+The main function displays the extracted user information in the terminal.
+
+### 7. Exception Handling
+
+Basic exception handling is implemented using try-except to handle errors encountered during API communication or data processing.
+
+## Key Python Concepts Practised
 
 - Python functions
+- Function return values
 - API integration
 - HTTP GET requests
 - JSON response handling
-- Dictionary access and nested dictionaries
+- Python dictionaries
+- Nested dictionary access
 - Conditional statements
 - Exception handling
-- Main function and `if __name__ == "__main__"`
+- Main function
+- Python execution entry point using `if __name__ == "__main__"`
+
+## Data Engineering Concepts Demonstrated
+
+| Concept | Practical Implementation |
+|---|---|
+| Data ingestion | Retrieving data from an external API |
+| Structured data processing | Parsing JSON responses |
+| Data extraction | Selecting required fields from nested dictionaries |
+| Response validation | Checking the API response success indicator |
+| Error handling | Handling exceptions during execution |
+| Code reusability | Organizing processing logic using functions |
+
+## Learning Outcomes
+
+Through this project, I developed practical experience in:
+
+- Understanding how applications communicate with external APIs.
+- Retrieving structured data from external sources.
+- Processing JSON responses using Python.
+- Extracting required information from nested data structures.
+- Implementing basic response validation.
+- Handling API-related execution errors.
+- Writing reusable Python functions.
+- Understanding the fundamentals of API-based data ingestion.
+
+This project establishes a foundation for more advanced data ingestion, validation and database integration workflows.
+
+## Current Limitations
+
+- Retrieves one random user per execution.
+- Displays results in the terminal without persistent storage.
+- Does not implement dedicated API timeout handling.
+- Does not implement explicit HTTP status code validation.
+- Does not implement automatic retry mechanisms.
+- Does not include structured logging or automated unit tests.
 
 ## Future Improvements
 
-- Fetch multiple random users.
-- Add API timeout handling.
-- Add HTTP status code validation.
-- Save fetched user information into a JSON or CSV file.
-- Add logging instead of relying only on print statements.
-
-## Author
-
-**Python & Data Engineering Practice Project**
-
-This project is part of my journey to learn Python, APIs, JSON, and practical data engineering concepts.
+The following features are planned for
