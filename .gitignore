@@ -1,22 +1,38 @@
 
-# Virtual environment
+# ==================================================
+# VIRTUAL ENVIRONMENTS
+# ==================================================
+
 .venv/
 venv/
 env/
 
-# Python cache files
+
+# ==================================================
+# PYTHON CACHE AND TEST CACHE
+# ==================================================
+
 __pycache__/
 *.py[cod]
 *.pyo
+.pytest_cache/
+.coverage
+htmlcov/
 
-# Environment variables and secrets
+
+# ==================================================
+# ENVIRONMENT VARIABLES AND SECRETS
+# ==================================================
+
 .env
 .env.*
 !.env.example
 
-# Ignore data folders by default
-# Allow CSV, Excel, JSON and Parquet practice datasets
-# Keep database files excluded
+
+# ==================================================
+# ROOT-LEVEL PRACTICE DATA
+# ==================================================
+
 data/*
 !data/
 !data/**/*.csv
@@ -24,6 +40,12 @@ data/*
 !data/**/*.json
 !data/**/*.parquet
 !data/**/
+!data/**/.gitkeep
+
+
+# ==================================================
+# ROOT-LEVEL PRACTICE OUTPUT
+# ==================================================
 
 output/*
 !output/
@@ -32,16 +54,49 @@ output/*
 !output/**/*.json
 !output/**/*.parquet
 !output/**/
+!output/**/.gitkeep
+
+
+# ==================================================
+# DAY 13 - DATA QUALITY PROJECT
+# ==================================================
+
+# Ignore generated output files
+src/data_quality/output/*
+!src/data_quality/output/.gitkeep
+
+# Ignore runtime logs
+src/data_quality/logs/*
+!src/data_quality/logs/.gitkeep
+
+
+# ==================================================
+# LOCAL DATABASE FILES
+# ==================================================
 
 *.db
+*.sqlite
+*.sqlite3
 
-# IDE
+
+# ==================================================
+# IDE CONFIGURATION
+# ==================================================
+
 .vscode/
 .idea/
 
-# Logs
+
+# ==================================================
+# LOG FILES
+# ==================================================
+
 *.log
 
-# Operating system files
+
+# ==================================================
+# OPERATING SYSTEM FILES
+# ==================================================
+
 .DS_Store
 Thumbs.db
