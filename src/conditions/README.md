@@ -1,22 +1,28 @@
-# Python Conditional Statements – Practice Projects
+# Python Conditional Statements — Practice Projects
+
+A collection of 10 practical Python exercises focused on conditional statements, decision-making and logical programming.
 
 ## Project Overview
 
-This repository contains beginner-level Python practice exercises focused on conditional statements.
+This project is part of my structured 60-day Data Engineering learning roadmap.
 
-The exercises demonstrate how to use `if`, `elif`, and `else` statements to make decisions based on user input and different conditions.
+The exercises demonstrate how to use `if`, `elif` and `else` statements to make decisions based on user input, comparison operators and business rules.
 
-The goal of this project is to strengthen Python fundamentals through practical, real-world examples.
+The objective is to strengthen Python programming fundamentals through practical problem-solving and develop the logical thinking required for data validation, data transformation and data engineering workflows.
 
-## Technologies Used
+## Technologies and Concepts Used
 
-- Python 3
-- Conditional Statements
-- User Input (`input()`)
-- Type Conversion (`int()`)
-- String Methods (`capitalize()`)
-- Nested If Statements
-- Comparison and Logical Operators
+| Technology / Concept | Purpose |
+|---|---|
+| Python 3 | Programming language |
+| Conditional statements | Decision-making |
+| input() | Accepting user input |
+| int() | Numeric type conversion |
+| capitalize() | String standardization |
+| Nested conditions | Handling multiple decision levels |
+| Comparison operators | Comparing values |
+| Logical operators | Combining multiple conditions |
+| Modulo operator | Checking divisibility |
 
 ## Project Structure
 
@@ -37,130 +43,69 @@ conditions/
 └── README.md
 ```
 
-## Practice Exercises
+## Practice Exercises Summary
 
-### 1. Age Group Categorization – `age.py`
-Classifies a person into an age group:
-- Child: Below 13
-- Teenager: 13–19
-- Adult: 20–59
-- Senior: 60 and above
+| No. | Exercise | Python File | Main Concept |
+|---:|---|---|---|
+| 1 | Age Group Categorization | age.py | Range-based conditions |
+| 2 | Coffee Customization | coffee.py | Conditional customization |
+| 3 | Grade Calculator | garde.py | Numeric classification |
+| 4 | Fruit Ripeness Checker | fruit.py | String comparison |
+| 5 | Leap Year Checker | leapyear.py | Logical and modulo operators |
+| 6 | Password Strength Checker | password.py | Length-based classification |
+| 7 | Pet Food Recommendation | pet.py | Multiple conditions |
+| 8 | Movie Ticket Pricing | tickets.py | Conditional calculations |
+| 9 | Transportation Selection | transportation.py | Range-based decision-making |
+| 10 | Weather Activity Suggestion | weather.py | Category-based conditions |
 
-### 2. Coffee Customization – `coffee.py`
-Customizes a coffee order based on:
-- Coffee size
-- Whether the customer wants an extra espresso shot
+## Detailed Practice Exercises
 
-### 3. Grade Calculator – `garde.py`
-Calculates a student's grade based on marks:
-- A: 90–100
-- B: 80–89
-- C: 70–79
-- D: 60–69
-- F: Below 60
+### 1. Age Group Categorization — age.py
 
-### 4. Fruit Ripeness Checker – `fruit.py`
-Checks banana ripeness based on its color:
-- Green: Unripe
-- Yellow: Ripe
-- Brown or another color: Overripe
+Classifies a person into an age group based on the entered age.
 
-### 5. Leap Year Checker – `leapyear.py`
-Checks whether a year is a leap year using divisibility rules:
-- Divisible by 4
-- Not divisible by 100, unless also divisible by 400
+| Age Range | Category |
+|---|---|
+| Below 13 | Child |
+| 13–19 | Teenager |
+| 20–59 | Adult |
+| 60 and above | Senior |
 
-### 6. Password Strength Checker – `password.py`
-Checks password strength based on its length:
-- Below 6 characters: Weak
-- 6–10 characters: Medium
-- More than 10 characters: Strong
+**Concepts practised:** Numeric comparisons, range-based classification and conditional statements.
 
-### 7. Pet Food Recommendation – `pet.py`
-Recommends food based on the pet's species and age:
-- Dog below 2 years: Puppy food
-- Older dog: Dog food
-- Cat above 5 years: Senior cat food
-- Other cats: Kitten food
+### 2. Coffee Customization — coffee.py
 
-### 8. Movie Ticket Pricing – `tickets.py`
-Calculates movie ticket prices based on:
-- Adults (18 and above): $12
-- Children: $8
-- Wednesday discount: $2
+Customizes a coffee order based on customer preferences.
 
-### 9. Transportation Mode Selection – `transportation.py`
-Suggests transportation based on distance:
-- Below 3 km: Walk
-- 3–15 km: Bike
-- Above 15 km: Car
+The program considers:
 
-### 10. Weather Activity Suggestion – `weather.py`
-Suggests an activity based on weather:
-- Sunny: Go for a walk
-- Rainy: Read a book
-- Snowy: Build a snowman
+- Coffee size.
+- Whether the customer wants an extra espresso shot.
 
-## How to Run the Projects
+**Concepts practised:** User input, string comparison and conditional customization.
 
-### Step 1: Install Python
+### 3. Grade Calculator — garde.py
 
-Make sure Python 3 is installed on your computer.
+Calculates a student's grade based on the entered marks.
 
-Check the installation:
+| Marks | Grade |
+|---|---|
+| 90–100 | A |
+| 80–89 | B |
+| 70–79 | C |
+| 60–69 | D |
+| Below 60 | F |
 
-```bash
-python --version
-```
+**Concepts practised:** Multiple conditional branches, numeric comparison and rule-based classification.
 
-### Step 2: Open the Project Folder
+### 4. Fruit Ripeness Checker — fruit.py
 
-Open the project folder in VS Code or your preferred code editor.
+Checks banana ripeness based on its color.
 
-### Step 3: Run an Exercise
+| Color | Ripeness |
+|---|---|
+| Green | Unripe |
+| Yellow | Ripe |
+| Brown or another color | Overripe |
 
-For example:
-
-```bash
-python age.py
-```
-
-You can run any of the other Python files using the same approach.
-
-## Key Python Concepts Practiced
-
-- `if` statements
-- `elif` statements
-- `else` statements
-- Nested conditional statements
-- Logical operators (`and`, `or`)
-- Comparison operators (`<`, `>`, `>=`, `==`, `!=`)
-- Ternary conditional expressions
-- User input and type conversion
-- String methods
-- Basic exception and input validation concepts
-
-## Learning Objectives
-
-After completing these exercises, I have practiced:
-
-1. Making decisions using Python conditions.
-2. Applying multiple conditions using `elif`.
-3. Working with nested `if` statements.
-4. Using logical operators to combine conditions.
-5. Solving beginner-level real-world programming problems.
-
-## Future Improvements
-
-- Add input validation for incorrect values.
-- Handle negative ages and distances.
-- Validate marks between 0 and 100.
-- Improve password checking with uppercase letters, numbers, and special characters.
-- Convert repeated logic into reusable functions.
-- Add unit tests using `pytest`.
-
-## Author
-
-**Python Programming Practice**
-
-This project is part of my learning journey toward becoming a Data Engineer.
+**Concepts practised:** String comparison and category
