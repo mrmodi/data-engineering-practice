@@ -235,16 +235,8 @@ def run_pipeline(dry_run=True):
 
         else:
 
-            inserted_count, skipped_count = (
-                load_valid_records(valid_records)
-            )
+            inserted_count, skipped_count = (load_valid_records(valid_records))
 
-
-        # ------------------------------------------
-        # 10. DISPLAY FINAL REPORT
-        # ------------------------------------------
-
-        
         # ------------------------------------------
         # 10. DISPLAY FINAL REPORT
         # ------------------------------------------

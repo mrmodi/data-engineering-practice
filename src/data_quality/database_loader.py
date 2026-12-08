@@ -86,10 +86,7 @@ def prepare_records(valid_records):
 
         records_to_insert.append(record)
 
-    logger.info(
-        "Records prepared for insertion: %d",
-        len(records_to_insert)
-    )
+    logger.info("Records prepared for insertion: %d", len(records_to_insert))
 
     return records_to_insert
 
@@ -121,11 +118,9 @@ def insert_records(cursor, records_to_insert):
 
     skipped_count = supplied_count - inserted_count
 
-    logger.info(
-        "Records supplied: %d", supplied_count)
+    logger.info("Records supplied: %d", supplied_count)
 
-    logger.info(
-        "Uncommitted inserted records: %d", inserted_count)
+    logger.info("Uncommitted inserted records: %d", inserted_count)
 
     logger.info("Existing employee IDs skipped: %d", skipped_count)
 
@@ -162,38 +157,23 @@ def load_valid_records(valid_records):
         cursor = conn.cursor()
 
         # Insert validated records
-        inserted_count, skipped_count = insert_records(
-            cursor,
-            records_to_insert
-        )
+        inserted_count, skipped_count = insert_records(cursor, records_to_insert)
 
         # Verify record reconciliation
         if inserted_count + skipped_count != len(records_to_insert):
 
-            raise ValueError(
-                "Database record reconciliation failed."
-            )
+            raise ValueError("Database record reconciliation failed.")
 
         # Commit transaction
         conn.commit()
 
-        logger.info(
-            "Transaction committed successfully."
-        )
+        logger.info("Transaction committed successfully.")
 
-        logger.info(
-            "New records inserted: %d",
-            inserted_count
-        )
+        logger.info("New records inserted: %d", inserted_count)
 
-        logger.info(
-            "Existing employee IDs skipped: %d",
-            skipped_count
-        )
+        logger.info("Existing employee IDs skipped: %d", skipped_count)
 
-        logger.info(
-            "Database record reconciliation successful."
-        )
+        logger.info("Database record reconciliation successful.")
 
         return inserted_count, skipped_count
 
@@ -207,15 +187,11 @@ def load_valid_records(valid_records):
 
                 conn.rollback()
 
-                logger.info(
-                    "Transaction rolled back successfully."
-                )
+                logger.info("Transaction rolled back successfully.")
 
             except psycopg2.Error:
 
-                logger.exception(
-                    "Transaction rollback failed."
-                )
+                logger.exception("Transaction rollback failed.")
 
         raise
 
@@ -247,9 +223,7 @@ if __name__ == "__main__":
 
     BASE_DIR = Path(__file__).resolve().parent
 
-    VALID_FILE = (
-        BASE_DIR / "output" / "valid_employees.csv"
-    )
+    VALID_FILE = (BASE_DIR / "output" / "valid_employees.csv")
 
     valid_records = pd.read_csv(VALID_FILE)
 
@@ -257,9 +231,7 @@ if __name__ == "__main__":
 
     print(valid_records)
 
-    inserted_count, skipped_count = load_valid_records(
-        valid_records
-    )
+    inserted_count, skipped_count = load_valid_records(valid_records)
 
     print("\n========== DATABASE LOAD SUMMARY ==========")
 
@@ -269,10 +241,7 @@ if __name__ == "__main__":
 
     print("Existing IDs skipped:", skipped_count)
 
-    print(
-        "Total processed records:",
-        inserted_count + skipped_count
-    )
+    print("Total processed records:", inserted_count + skipped_count)
 
     logger.info("Database loader execution completed.")
 

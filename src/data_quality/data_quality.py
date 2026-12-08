@@ -34,10 +34,7 @@ def load_raw_data():
 
         df = pd.read_csv(RAW_FILE)
 
-        logger.info(
-            "Dataset loaded successfully. Total records: %d",
-            len(df)
-        )
+        logger.info("Dataset loaded successfully. Total records: %d", len(df))
 
         return df
 
@@ -80,19 +77,13 @@ def validate_missing_values(df):
 
     logger.info("Starting missing value validation.")
 
-    missing_mask = (
-        df["employee_id"].isna()
-        | df["name"].isna()
-    )
+    missing_mask = (df["employee_id"].isna() | df["name"].isna())
 
     missing_count = int(missing_mask.sum())
 
     if missing_count > 0:
 
-        logger.warning(
-            "Records with missing mandatory values: %d",
-            missing_count
-        )
+        logger.warning("Records with missing mandatory values: %d", missing_count)
 
     else:
 
@@ -109,19 +100,13 @@ def validate_duplicates(df):
 
     logger.info("Starting duplicate record validation.")
 
-    duplicate_mask = df.duplicated(
-        subset=["employee_id"],
-        keep="first"
-    )
+    duplicate_mask = df.duplicated(subset=["employee_id"], keep="first")
 
     duplicate_count = int(duplicate_mask.sum())
 
     if duplicate_count > 0:
 
-        logger.warning(
-            "Records with duplicate employee IDs: %d",
-            duplicate_count
-        )
+        logger.warning("Records with duplicate employee IDs: %d", duplicate_count)
 
     else:
 
@@ -147,10 +132,7 @@ def validate_data_types(df):
 
     for col in numeric_columns:
 
-        converted_df[col] = pd.to_numeric(
-            converted_df[col],
-            errors="coerce"
-        )
+        converted_df[col] = pd.to_numeric(converted_df[col], errors="coerce")
 
     invalid_type_mask = (
         converted_df["employee_id"].isna()
@@ -162,10 +144,7 @@ def validate_data_types(df):
 
     if invalid_type_count > 0:
 
-        logger.warning(
-            "Records with invalid or missing numeric values: %d",
-            invalid_type_count
-        )
+      logger.warning("Records with invalid or missing numeric values: %d", invalid_type_count)
 
     else:
 
@@ -221,10 +200,7 @@ def validate_ranges(converted_df):
 
     if invalid_range_count > 0:
 
-        logger.warning(
-            "Records violating numeric range or integer rules: %d",
-            invalid_range_count
-        )
+     logger.warning("Records violating numeric range or integer rules: %d", invalid_range_count)
 
     else:
 
@@ -258,10 +234,7 @@ def validate_business_rules(df):
 
     if invalid_department_count > 0:
 
-        logger.warning(
-            "Records with invalid departments: %d",
-            invalid_department_count
-        )
+        logger.warning("Records with invalid departments: %d", invalid_department_count)
 
     else:
 
