@@ -1,14 +1,31 @@
 # Data Engineering Practice Repository
 
-A hands-on learning repository documenting my journey toward becoming a Data Engineer.
+A hands-on learning repository documenting my journey toward becoming a Data Engineer through practical implementation, structured learning, database programming, data processing and real-world projects.
 
-This repository follows a structured 60-day Data Engineering learning roadmap. It contains Python exercises, practical coding tasks, data manipulation exercises, and real-world projects designed to build strong programming and data engineering fundamentals.
+This repository follows a structured 60-day Data Engineering learning roadmap, focusing on developing strong programming, SQL, database management, data quality and data engineering fundamentals.
 
-My focus is on learning concepts step by step, writing clean and reusable code, solving practical problems, and building projects that demonstrate my technical skills.
+My approach emphasizes learning concepts step by step, writing clean and reusable code, implementing practical solutions, testing data integrity and building projects that demonstrate industry-relevant technical skills.
+
+## Learning Progress
+
+![Learning Progress](https://img.shields.io/badge/Learning%20Progress-21.67%25-blue)
+![Days Completed](https://img.shields.io/badge/Days%20Completed-13%2F60-green)
+![Python](https://img.shields.io/badge/Python-3.10-blue)
+![PostgreSQL](https://img.shields.io/badge/Database-PostgreSQL-blue)
+![Status](https://img.shields.io/badge/Status-Actively%20Learning-green)
+
+| Metric | Current Progress |
+|---|---|
+| Total roadmap duration | 60 days |
+| Days completed | 13 |
+| Remaining days | 47 |
+| Overall progress | 21.67% |
+| Next milestone | Day 14 — Comprehensive Revision Project |
+| Career objective | Junior Data Engineer |
 
 ## Learning Roadmap
 
-I am following a structured 60-day checklist as my primary learning roadmap. The original sequence is maintained so that each topic builds on previously learned concepts.
+I follow a structured 60-day checklist as my primary learning roadmap. The original learning sequence is maintained so that each topic builds on previously acquired knowledge.
 
 ### 1. Python Programming — Days 1–7
 
@@ -19,177 +36,636 @@ Topics covered:
 - Python fundamentals
 - Variables and data types
 - Conditional statements
-- Loops
-- Lists and dictionaries
-- Functions
+- Loops and iterations
+- Lists, dictionaries, tuples and sets
+- Functions and reusable programming
 - Python libraries
 - JSON handling
-- API fundamentals
+- REST API fundamentals
 - File handling
 - Exception handling
-- Practical Python exercises
+- Practical Python programming exercises
+- Modular code organization
 
-### 2. SQL and Database Fundamentals — Starting Day 8
+### 2. SQL and Database Fundamentals — Days 8–11
 
-**Status: Upcoming / In Progress**
+**Status: Completed**
 
-This phase follows the Python section of my learning checklist.
+Developed practical SQL skills using PostgreSQL and interview-oriented database exercises.
 
-Planned learning areas include:
+#### SQL Fundamentals
 
-- SQL fundamentals
-- Database concepts
-- Writing SQL queries
-- Filtering and sorting data
+- SELECT, FROM and DISTINCT
+- WHERE and filtering
+- ORDER BY and sorting
 - Aggregate functions
 - GROUP BY and HAVING
-- Joins
-- Subqueries
-- Practical database exercises
+- INNER JOIN
+- LEFT JOIN
+- CROSS JOIN
+- SELF JOIN
+- CASE WHEN
+- NULL handling
+- COALESCE and NULLIF
 
-### 3. Pandas and Data Manipulation
+#### Intermediate and Advanced SQL
 
-Learning and practising data manipulation using Python and Pandas.
+- Scalar subqueries
+- IN and NOT IN subqueries
+- Correlated subqueries
+- EXISTS and NOT EXISTS
+- Nested subqueries
+- Common Table Expressions (CTEs)
+- Window functions
+- ROW_NUMBER()
+- RANK()
+- DENSE_RANK()
+- PARTITION BY
+- Running totals
 
-Topics include:
+#### SQL Performance Fundamentals
+
+- Database indexes
+- Sequential scans
+- Index scans
+- EXPLAIN
+- EXPLAIN ANALYZE
+- Query execution plans
+- Basic query performance optimization
+
+#### Practical Performance Experiment
+
+Performed an indexing experiment using a PostgreSQL table containing 1,000,000 records.
+
+| Query Execution Method | Observed Execution Time |
+|---|---:|
+| Parallel sequential scan | Approximately 156 ms |
+| Index scan | Approximately 0.090 ms |
+
+This experiment demonstrated how appropriate indexing can significantly improve selective database queries.
+
+Execution times are specific to the local practice environment and query conditions.
+
+### 3. Python and PostgreSQL Integration — Day 12
+
+**Status: Completed**
+
+Implemented database connectivity and data loading operations using Python and psycopg2.
+
+Topics covered:
+
+- PostgreSQL database connectivity
+- Database connections and cursors
+- Secure password input using getpass()
+- Parameterized SQL queries
+- Single record insertion
+- Multiple record insertion
+- Batch insertion using executemany()
+- Reading CSV datasets
+- Loading CSV data into PostgreSQL
+- Bulk loading using PostgreSQL COPY
+- Database exception handling
+- Transaction management
+- Commit and rollback operations
+- Batch insertion error handling
+- Database integrity verification
+
+[View Day 12 — PostgreSQL Practice](./src/postgresql_practise/)
+
+### 4. Data Quality and Validation — Day 13
+
+**Status: Completed**
+
+Implemented an end-to-end employee data quality and validation pipeline using Python, Pandas and PostgreSQL.
+
+Topics covered:
+
+- Data quality fundamentals
+- Missing value detection
+- Duplicate record detection
+- Data type validation
+- Numeric range validation
+- Business rule validation
+- Boolean validation masks
+- Multiple rejection reasons
+- Valid and rejected record separation
+- Rejected record management
+- Data quality metrics
+- Structured logging
+- PostgreSQL constraints
+- Transaction-safe database loading
+- Idempotent database operations
+- Record reconciliation
+- Pipeline orchestration
+- Dry-run and actual execution modes
+- SQL-based data integrity verification
+
+[View Day 13 — Data Quality Pipeline](./src/data_quality/)
+
+### 5. Pandas and Data Manipulation
+
+**Status: Fundamentals completed and actively practising**
+
+Topics covered:
 
 - Pandas Series and DataFrames
 - Reading and writing CSV files
-- Selecting and filtering data
+- Dataset inspection
+- Selecting and filtering records
 - Data cleaning and preprocessing
-- Handling missing values
-- Removing duplicate records
+- Missing value handling
+- Duplicate record removal
 - Data type conversion
+- Outlier handling
 - Grouping and aggregation
+- Boolean masking
+- Data standardization
 - Data validation
+- Data transformation
 - Practical data-processing exercises
 
-### 4. Linux Fundamentals
+### 6. Linux Fundamentals
 
-Learning essential Linux commands and concepts used in data engineering environments.
+**Status: Practising**
 
-### 5. Unit Testing
+Developing command-line skills used in data engineering environments, including filesystem navigation, file operations and essential Linux commands.
 
-Practising how to write reliable and testable Python code.
+### 7. Unit Testing and Code Reliability
 
-Topics include:
+**Status: Practised through projects**
+
+Topics covered:
 
 - Unit testing fundamentals
 - Pytest
 - Assertions
 - Fixtures
 - Parametrized tests
-- Testing exceptions
+- Exception testing
 - Testing reusable functions
+- Data validation testing
 - Debugging failed tests
+- Edge case handling
 
-### 6. Data Engineering Concepts
+### 8. Upcoming Data Engineering Concepts
 
-Progressively developing practical knowledge of data engineering concepts according to the learning roadmap.
+**Status: Planned according to the learning roadmap**
 
-The repository will be updated as I complete each phase of the checklist.
+Future learning will focus on developing more advanced data engineering skills while maintaining the original roadmap sequence.
 
-## Projects
+The next milestone is a comprehensive Day 14 revision project that combines previously learned concepts.
 
-This repository contains practical projects that combine concepts learned during the roadmap.
+Planned project features include:
 
-### 1. Customer Churn Analysis and Data Cleaning
+- CSV and JSON data processing
+- REST API integration
+- Advanced data validation
+- Data quality scoring
+- Rejected record management
+- PostgreSQL integration
+- Logging and exception handling
+- Automated testing
+- Performance benchmarking
+
+These features are planned for future implementation.
+
+---
+
+## Projects and Practical Implementations
+
+### 1. Employee Data Quality and Validation Pipeline
+
+**Day 13 — Completed**
+
+**Technologies:** Python, Pandas, PostgreSQL, psycopg2, SQL, Logging
+
+[View Project and Documentation](./src/data_quality/)
+
+#### Project Overview
+
+Developed a modular employee data validation pipeline that processes raw employee records, identifies data quality issues, separates valid and invalid records, generates quality metrics and loads validated records into PostgreSQL.
+
+The pipeline demonstrates practical data engineering concepts including validation, rejected record management, database integrity, transaction handling and repeatable execution.
+
+#### Pipeline Architecture
+
+```mermaid
+flowchart TD
+    A[Raw Employee CSV] --> B[Load and Inspect Data]
+    B --> C[Data Quality Validation]
+    C --> D[Combine Validation Results]
+    D --> E[Valid Records]
+    D --> F[Rejected Records]
+    E --> G[Validated CSV]
+    F --> H[Rejected CSV with Reasons]
+    G --> I[PostgreSQL Loading]
+    I --> J[SQL Verification]
+    D --> K[Quality Metrics]
+    K --> L[Execution Report]
+    J --> L
+```
+
+#### Key Features
+
+- Five categories of data quality validation.
+- Detection of missing mandatory values.
+- Duplicate employee ID detection.
+- Numeric data type conversion and validation.
+- Numeric range and integer validation.
+- Department business rule validation.
+- Multiple rejection reasons for invalid records.
+- Preservation of original rejected data.
+- Separate valid and rejected CSV exports.
+- Data quality metrics and execution summaries.
+- File and console logging.
+- PostgreSQL primary key and CHECK constraints.
+- Parameterized batch database insertion.
+- Transaction management and rollback.
+- Idempotent loading using ON CONFLICT DO NOTHING.
+- Record reconciliation and SQL verification.
+- Dry-run and actual database loading modes.
+
+#### Execution Results
+
+| Metric | Result |
+|---|---:|
+| Total raw records | 10 |
+| Valid records | 3 |
+| Rejected records | 7 |
+| Acceptance rate | 30.00% |
+| Rejection rate | 70.00% |
+| Missing mandatory value failures | 1 |
+| Duplicate record failures | 1 |
+| Invalid numeric value failures | 1 |
+| Invalid range failures | 3 |
+| Invalid department failures | 1 |
+| Total validation rule failures | 7 |
+| Final PostgreSQL records | 3 |
+| Duplicate IDs in PostgreSQL | 0 |
+| Total validated employee salary | 190,000.00 |
+| Average validated employee salary | 63,333.33 |
+
+The intentionally invalid synthetic dataset was designed to test multiple data quality scenarios.
+
+#### Idempotency Verification
+
+| Metric | Initial Successful Load | Repeated Execution |
+|---|---:|---:|
+| Valid records supplied | 3 | 3 |
+| New records inserted | 3 | 0 |
+| Existing employee IDs skipped | 0 | 3 |
+| Final database records | 3 | 3 |
+| Duplicate employee IDs | 0 | 0 |
+
+Repeated executions successfully preserved the existing database records without creating duplicates.
+
+The current conflict-handling strategy skips existing employee IDs rather than updating their values.
+
+#### Skills Demonstrated
+
+Data validation, modular pipeline development, rejected record management, database integration, transaction management, logging, idempotency, data reconciliation and data integrity verification.
+
+---
+
+### 2. Python and PostgreSQL Integration
+
+**Day 12 — Completed**
+
+**Technologies:** Python, PostgreSQL, psycopg2, SQL, CSV
+
+[View Project and Documentation](./src/postgresql_practise/)
+
+#### Project Overview
+
+Developed a collection of practical database programming exercises demonstrating how Python applications communicate with PostgreSQL, insert records, process CSV datasets and manage database transactions.
+
+The exercises progress from basic database connectivity to batch insertion, bulk loading and database error recovery.
+
+#### Key Features
+
+- PostgreSQL connectivity using psycopg2.
+- Secure runtime password input.
+- Database cursor management.
+- Single and multiple record insertion.
+- Parameterized SQL queries.
+- CSV file processing.
+- Batch insertion using executemany().
+- Bulk loading using PostgreSQL COPY.
+- Exception handling for database operations.
+- Transaction management using commit and rollback.
+- Batch insertion error handling.
+- Verification of database integrity after failed operations.
+
+#### Practical Implementations
+
+| Python Script | Purpose |
+|---|---|
+| db_connection.py | PostgreSQL connection and connectivity verification |
+| insert_data.py | Single record insertion |
+| insert_multiple_data.py | Multiple record insertion |
+| csv_loader.py | CSV data loading |
+| bulk_csv_loader.py | Bulk CSV loading |
+| exception_handling.py | Database exception handling |
+| transactions.py | Transaction management |
+| batch_exception_handling.py | Batch insertion failure handling |
+| bulk_error_handling.py | Bulk loading failure handling |
+
+#### Project Achievements
+
+- Successfully established Python and PostgreSQL connectivity.
+- Implemented parameterized SQL queries.
+- Loaded structured employee datasets into PostgreSQL.
+- Practised multiple database insertion methods.
+- Implemented batch and bulk data loading.
+- Verified transaction commit and rollback behavior.
+- Preserved previously committed records during failed transactions.
+- Practised secure database credential handling.
+
+#### Skills Demonstrated
+
+Database programming, SQL integration, CSV ingestion, batch processing, bulk loading, exception handling, transaction management and database integrity.
+
+---
+
+### 3. Customer Churn Analysis and Data Cleaning
+
+**Status: Completed**
 
 **Technologies:** Python, Pandas, Pytest
 
-Project objectives:
+[View Project and Documentation](./src/customers_churn/)
 
-- Clean raw customer data.
-- Handle missing and invalid values.
-- Remove duplicate records.
-- Perform customer churn analysis.
-- Calculate revenue loss.
-- Build reusable Python functions.
-- Implement data validation.
-- Write automated unit tests using Pytest.
+#### Project Overview
 
-Project achievements:
+Developed a customer data cleaning, validation and churn analysis project to identify customer retention patterns, analyze subscription behavior and calculate revenue loss associated with customer churn.
 
-- Processed 25 original customer records.
-- Produced 24 cleaned customer records.
-- Removed duplicate records.
-- Eliminated missing values.
+The project combines data preprocessing, business metric calculations, reusable functions, data validation and automated testing.
+
+#### Data Cleaning and Preprocessing
+
+- Handled missing customer names.
+- Handled missing monthly charges.
+- Removed duplicate customer records.
+- Converted invalid numeric values.
+- Detected and corrected invalid age values.
+- Standardized customer names and city names.
+- Standardized subscription categories.
+- Exported cleaned customer datasets.
 - Implemented reusable data validation functions.
-- Completed 41 passing unit tests.
 
-### 2. Sales Data Management
+#### Customer Churn Analysis
 
-**Technologies:** Python, Pandas
+Analyzed customer churn across multiple business dimensions:
 
-Project objectives:
+- Subscription type
+- Contract type
+- Payment method
+- Customer city
+- Gender
+- Customer tenure
+- Monthly charges
+- Customer retention
+- Revenue loss
 
-- Read and process sales data.
-- Clean and organize datasets.
-- Perform calculations and aggregations.
-- Generate sales summaries and reports.
+#### Project Results
 
-### More projects will be added as I progress through the Data Engineering roadmap.
+| Metric | Result |
+|---|---:|
+| Original customer records | 25 |
+| Cleaned customer records | 24 |
+| Duplicate records after cleaning | 0 |
+| Missing values after cleaning | 0 |
+| Retained customers | 16 |
+| Churned customers | 8 |
+| Overall churn rate | 33.33% |
+| Total monthly revenue | ₹20,554.17 |
+| Retained monthly revenue | ₹13,554.17 |
+| Monthly revenue lost | ₹7,000.00 |
+| Revenue loss percentage | 34.06% |
+| Passing unit tests | 41 |
+
+#### Key Business Findings
+
+| Business Dimension | Highest Observed Churn Category | Churn Rate |
+|---|---|---:|
+| Subscription | Standard | 85.71% |
+| Contract | Monthly | 45.45% |
+| Payment method | Credit Card | 50.00% |
+| City | Mumbai | 83.33% |
+| Gender | Female | 41.67% |
+| Tenure | New customers | 44.44% |
+
+The subscription comparison excludes the Unknown category because it contains insufficient information for meaningful business interpretation.
+
+These findings are based on a small synthetic practice dataset and are not intended to represent general customer behavior.
+
+#### Testing and Validation
+
+Implemented 41 passing automated tests covering:
+
+- Churn rate calculations
+- Missing required columns
+- Empty datasets
+- Missing customer IDs
+- Duplicate customer IDs
+- Invalid churn values
+- Missing and negative monthly charges
+- Invalid customer tenure
+- Invalid business categories
+- Exception handling and edge cases
+
+#### Skills Demonstrated
+
+Data cleaning, data transformation, business analytics, data validation, revenue analysis, reusable Python functions, automated testing and code reliability.
+
+---
+
+### 4. Sales Data Management System
+
+**Status: Completed**
+
+**Technologies:** Python
+
+[View Project](./src/sales_data_management/)
+
+#### Project Overview
+
+Developed a Python-based sales data management system to process structured sales records, calculate business metrics and generate consolidated sales reports.
+
+The project focuses on applying Python programming fundamentals to practical business data-processing problems.
+
+#### Key Features
+
+- Identify unique customers and cities.
+- Calculate total sales revenue.
+- Calculate revenue generated by each customer.
+- Calculate revenue generated by each city.
+- Identify the highest revenue order.
+- Identify the highest-spending customer.
+- Calculate total product quantities.
+- Calculate revenue by product.
+- Count customer orders.
+- Identify best-selling products.
+- Identify low-selling products.
+- Filter sales records by product.
+- Generate consolidated sales reports.
+
+#### Technical Implementation
+
+Developed reusable Python functions for individual business calculations and combined their outputs into a final sales report.
+
+The implementation demonstrates the use of:
+
+- Lists and dictionaries
+- Loops and conditional statements
+- Functions and return values
+- Data filtering
+- Data aggregation
+- Sorting and comparisons
+- Business metric calculations
+- Modular programming
+- Formatted output generation
+
+#### Skills Demonstrated
+
+Python programming, structured data processing, business logic implementation, reusable functions, problem-solving and report generation.
+
+---
 
 ## Repository Structure
 
 ```text
 practise/
 │
-├── .venv/                  # Python virtual environment
-│
-├── src/                    # Python exercises and projects
+├── src/
+│   │
+│   ├── sales_data_management/
+│   │   └── Sales processing exercises
+│   │
 │   ├── customers_churn/
-│   └── sales_data_management/
+│   │   ├── data/
+│   │   ├── output/
+│   │   ├── src/
+│   │   ├── tests/
+│   │   └── README.md
+│   │
+│   ├── postgresql_practise/
+│   │   ├── data/
+│   │   ├── db_connection.py
+│   │   ├── insert_data.py
+│   │   ├── insert_multiple_data.py
+│   │   ├── csv_loader.py
+│   │   ├── bulk_csv_loader.py
+│   │   ├── exception_handling.py
+│   │   ├── transactions.py
+│   │   ├── batch_exception_handling.py
+│   │   ├── bulk_error_handling.py
+│   │   └── README.md
+│   │
+│   └── data_quality/
+│       ├── data/
+│       │   └── employees_raw.csv
+│       ├── logs/
+│       │   └── .gitkeep
+│       ├── output/
+│       │   └── .gitkeep
+│       ├── sql/
+│       │   ├── create_table.sql
+│       │   └── verification.sql
+│       ├── data_quality.py
+│       ├── database_loader.py
+│       ├── logger_config.py
+│       ├── main.py
+│       └── README.md
 │
-├── data/                   # Practice datasets
-│
-├── tests/                  # Unit tests
-│
+├── data/
+├── tests/
 ├── .gitignore
 ├── requirements.txt
 └── README.md
 ```
 
-Individual projects may also contain their own data, output, source code, tests, and README files.
+Individual projects may contain their own datasets, source code, SQL scripts, tests, generated outputs and documentation.
+
+Local virtual environments, Python cache files, runtime logs, sensitive configuration files and selected generated outputs are excluded from version control.
+
+---
 
 ## Technologies and Tools
 
 | Technology / Tool | Purpose |
 |---|---|
 | Python | Programming and data processing |
-| Pandas | Data manipulation and cleaning |
-| SQL | Database querying |
-| Pytest | Unit testing |
-| Linux | Command-line operations |
+| Pandas | Data manipulation, cleaning and validation |
+| SQL | Database querying and data analysis |
+| PostgreSQL | Relational database management |
+| psycopg2 | Python and PostgreSQL integration |
+| Pytest | Automated unit testing |
+| Python Logging | Application monitoring and execution logs |
 | JSON | Structured data handling |
-| REST APIs | Data exchange |
+| Requests | REST API communication |
+| REST APIs | External data exchange |
+| CSV | Structured data ingestion and export |
+| Linux | Command-line operations |
+| PowerShell | Local development and command-line operations |
 | Git | Version control |
-| GitHub | Source code management |
+| GitHub | Source code management and portfolio documentation |
+| GitHub Desktop | Repository and commit management |
 | VS Code | Development environment |
 
-Tools and technologies will be added as they are introduced in my learning roadmap.
+Additional technologies will be introduced according to the learning roadmap.
+
+## Data Engineering Skills Demonstrated
+
+| Skill Area | Practical Implementation |
+|---|---|
+| Python programming | Reusable functions and modular code |
+| SQL querying | Joins, subqueries, CTEs and window functions |
+| Query optimization | Indexes and execution plan analysis |
+| Data ingestion | CSV loading and PostgreSQL bulk loading |
+| Data transformation | Cleaning, conversion and standardization |
+| Data quality | Missing values, duplicates and business rules |
+| Rejected record management | Invalid record separation and rejection reasons |
+| Database integration | Python and PostgreSQL connectivity |
+| Batch processing | Multiple record insertion and COPY operations |
+| Transaction management | Commit, rollback and exception handling |
+| Idempotency | Duplicate-safe repeated database loading |
+| Data reconciliation | Input, output and database record verification |
+| Logging | File and console execution monitoring |
+| Unit testing | Automated testing using Pytest |
+| Version control | Git commits and GitHub repository management |
+| Documentation | Project READMEs and technical implementation reports |
+
+---
 
 ## Installation and Setup
 
-### 1. Clone the repository
+### Prerequisites
+
+- Python 3.10 or a compatible version
+- Git
+- PostgreSQL for database-related exercises
+- VS Code or another Python development environment
+
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/mrmodi/data-analytics-practice.git
 ```
 
-### 2. Navigate to the repository
+### 2. Navigate to the Repository
 
 ```bash
 cd data-analytics-practice
 ```
 
-### 3. Create a virtual environment
+### 3. Create a Virtual Environment
 
 ```bash
 python -m venv .venv
 ```
 
-### 4. Activate the virtual environment
+### 4. Activate the Virtual Environment
 
 Windows PowerShell:
 
@@ -197,50 +673,153 @@ Windows PowerShell:
 .\.venv\Scripts\Activate.ps1
 ```
 
-### 5. Install dependencies
+Linux or macOS:
+
+```bash
+source .venv/bin/activate
+```
+
+### 5. Install Dependencies
 
 ```bash
 python -m pip install -r requirements.txt
 ```
 
-### 6. Run a Python script
+### 6. Verify Dependencies
 
 ```bash
-python src/your_script.py
+python -m pip check
 ```
 
-Replace `your_script.py` with the actual script path.
+### 7. Configure PostgreSQL
 
-For individual projects, refer to their README files for project-specific instructions.
+For database-related exercises:
+
+- Install and start PostgreSQL.
+- Create a local practice database.
+- Configure the database name, host, port and username in the relevant Python scripts.
+- Create the required database tables.
+- Enter the PostgreSQL password when prompted.
+
+Passwords are requested at runtime using getpass() rather than being stored directly in the source code.
+
+Refer to the individual project README files for detailed database configuration instructions.
+
+## Running the Projects
+
+### Day 12 — PostgreSQL Practice
+
+```powershell
+cd src/postgresql_practise
+python db_connection.py
+```
+
+Run the remaining scripts according to the instructions in the project README.
+
+### Day 13 — Data Quality Pipeline
+
+Execute the table creation script in PostgreSQL before running the pipeline.
+
+```powershell
+cd src/data_quality
+python main.py
+```
+
+The pipeline performs validation, generates output CSV files, reports quality metrics and loads valid records into PostgreSQL.
+
+The current main entry point performs actual database loading. Use the dry-run configuration described in the project README to execute validation without database insertion.
+
+### Customer Churn Unit Tests
+
+From the repository root:
+
+```bash
+python -m pytest src/customers_churn/tests -v
+```
+
+Refer to the individual project documentation for additional execution instructions.
+
+---
+
+## Development and Code Quality Practices
+
+The repository emphasizes the following development practices:
+
+- Clean and readable Python code.
+- Reusable functions.
+- Modular project organization.
+- Meaningful variable and function names.
+- Structured exception handling.
+- Data validation before database insertion.
+- Parameterized SQL queries.
+- Transaction-safe database operations.
+- Secure runtime credential input.
+- Repeatable database loading.
+- Data reconciliation.
+- Structured application logging.
+- Automated unit testing.
+- Meaningful Git commit messages.
+- Detailed technical documentation.
+
+The projects are learning implementations that are progressively improved as new data engineering concepts are introduced.
+
+## Data Security and Version Control
+
+The repository uses synthetic practice datasets.
+
+The following files and directories are excluded from version control where applicable:
+
+- Python virtual environments.
+- Python cache files.
+- Environment variables and secret configuration files.
+- Runtime logs.
+- Local database files.
+- IDE configuration files.
+- Selected generated output datasets.
+- Test cache and coverage files.
+
+Empty project directories are preserved using .gitkeep files where necessary.
+
+Database credentials are requested securely during execution, and parameterized SQL queries are used for database insertion operations.
 
 ## Learning Goals
 
 My primary goals are:
 
 - Build strong Python programming fundamentals.
-- Develop practical SQL and database skills.
-- Become comfortable with Pandas and data manipulation.
+- Develop intermediate and advanced SQL skills.
+- Understand relational database concepts.
+- Develop practical PostgreSQL programming skills.
+- Become comfortable with data ingestion and transformation.
+- Build reliable data validation workflows.
+- Understand database transactions and data integrity.
+- Develop maintainable and reusable Python code.
 - Learn Linux commands used in data engineering.
-- Understand data validation and unit testing.
-- Develop reusable and maintainable Python code.
-- Build practical Data Engineering projects.
-- Prepare for Junior Data Engineer interviews.
-- Develop the technical skills required for a long-term career in Data Engineering.
+- Improve data processing and query performance.
+- Develop automated testing skills.
+- Build practical end-to-end data engineering projects.
+- Prepare for Junior Data Engineer technical interviews.
+- Develop industry-relevant skills for a long-term career in Data Engineering.
 
-## Learning Progress
+## Roadmap Progress Summary
 
-I use my 60-day Data Engineering checklist to track learning progress.
-
-| Learning Phase | Progress |
+| Learning Phase | Status |
 |---|---|
-| Python Fundamentals (Days 1–7) | Completed |
-| SQL (Starting Day 8) | Next phase |
-| Pandas and Data Manipulation | Practising |
-| Linux Fundamentals | Learning roadmap |
-| Unit Testing | Practised in projects |
-| Data Engineering Concepts | Upcoming roadmap topics |
+| Python Programming — Days 1–7 | Completed |
+| SQL Fundamentals — Days 8–9 | Completed |
+| Advanced SQL — Day 10 | Completed |
+| SQL Indexes and Query Optimization — Day 11 | Completed |
+| Python and PostgreSQL Integration — Day 12 | Completed |
+| Data Quality and Validation — Day 13 | Completed |
+| Comprehensive Revision Project — Day 14 | Upcoming |
+| Pandas and Data Manipulation | Actively practising |
+| Linux Fundamentals | Practising |
+| Unit Testing | Implemented in projects |
+| Advanced Data Engineering Concepts | Upcoming |
 
-This repository is continuously updated with new exercises, completed tasks, improvements, and projects.
+**Overall roadmap progress: 13/60 days — 21.67%**
+
+This repository is continuously updated with new exercises, completed tasks, technical improvements, project implementations and documentation.
 
 ## Author
 
@@ -250,8 +829,8 @@ GitHub: [@mrmodi](https://github.com/mrmodi)
 
 **Career Focus:** Junior Data Engineer
 
-**Learning Focus:** Python | SQL | Pandas | Linux | Data Engineering
+**Technical Focus:** Python | SQL | PostgreSQL | Pandas | Data Quality | Linux | Data Engineering
 
 ---
 
-*This repository is part of my continuous learning journey toward becoming a Data Engineer. The focus is on practical implementation, problem-solving, and building a strong technical foundation.*
+*This repository is part of my continuous learning journey toward becoming a Data Engineer. My focus is on practical implementation, problem-solving, reliable data processing and building a strong technical foundation through hands-on projects.*
