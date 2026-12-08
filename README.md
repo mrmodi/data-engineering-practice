@@ -6,6 +6,16 @@ This repository follows a structured 60-day Data Engineering learning roadmap, f
 
 My approach emphasizes learning concepts step by step, writing clean and reusable code, implementing practical solutions, testing data integrity and building projects that demonstrate industry-relevant technical skills.
 
+## Portfolio at a Glance
+
+| Project | Key recorded results | Documentation |
+|---|---|---|
+| Employee Data Quality Pipeline | 10 raw records, 3 accepted, 7 rejected; duplicate-safe repeated loading | [View project](./src/data_quality/) |
+| Python and PostgreSQL Integration | 9 practical scripts covering connectivity, batch loading, COPY and transactions | [View project](./src/postgresql_practise/) |
+| Customer Churn Analysis | 25 raw records, 24 cleaned, 41 passing tests, 33.33% churn | [View project](./src/customers_churn/) |
+| Sales Data Management | 6 orders, 11 units, ₹214,500 revenue | [View project](./src/sales_data_management/) |
+| PostgreSQL Query Optimization | Indexing experiment on 1,000,000 records | See SQL performance section below |
+
 ## Learning Progress
 
 ![Learning Progress](https://img.shields.io/badge/Learning%20Progress-21.67%25-blue)
@@ -104,7 +114,7 @@ Performed an indexing experiment using a PostgreSQL table containing 1,000,000 r
 
 This experiment demonstrated how appropriate indexing can significantly improve selective database queries.
 
-Execution times are specific to the local practice environment and query conditions.
+Execution times are specific to the local practice environment and query conditions. The figures above are retained from the recorded practice experiment; they should not be combined with measurements from other benchmark runs.
 
 ### 3. Python and PostgreSQL Integration — Day 12
 
@@ -510,6 +520,24 @@ The project focuses on applying Python programming fundamentals to practical bus
 - Filter sales records by product.
 - Generate consolidated sales reports.
 
+#### Recorded Sales Results
+
+| Metric | Result |
+|---|---:|
+| Total orders | 6 |
+| Unique customers | 4 |
+| Unique cities | 3 |
+| Product categories | 4 |
+| Total units sold | 11 |
+| Total revenue | ₹214,500 |
+| Average order value (derived) | ₹35,750 |
+| Highest-spending customer | Rahul — ₹101,500 |
+| Highest revenue product | Laptop — ₹150,000 |
+| Best-selling products by quantity | Laptop, Mobile, Mouse — 3 units each |
+| Low-selling product | Keyboard — 2 units |
+
+Customer, city and product revenue totals each reconcile to ₹214,500. These are documentation-level checks of the recorded sample results, not a separate automated validation module.
+
 #### Technical Implementation
 
 Developed reusable Python functions for individual business calculations and combined their outputs into a final sales report.
@@ -532,10 +560,21 @@ Python programming, structured data processing, business logic implementation, r
 
 ---
 
+## Additional Foundational Practice Projects
+
+| Practice project | Concepts demonstrated | Recorded or expected results |
+|---|---|---|
+| Python Conditional Statements | Branching, logical operators and business rules | 10 exercises |
+| Python Loops and Data Validation | Iteration, filtering, counters and sets | 3 exercises |
+| Random User Data Fetcher | HTTP GET, REST API, JSON and nested dictionaries | Username and country extracted per successful request |
+| Customer Data Cleaning with Pandas | Text standardization, numeric conversion, mixed dates and derived columns | Sample: 7 input rows, 6 output rows, 3 derived columns |
+
+These exercises establish the foundations for the larger projects above. See their individual README files for implementation details.
+
 ## Repository Structure
 
 ```text
-practise/
+data-engineering-practice/
 │
 ├── src/
 │   │
@@ -650,13 +689,13 @@ Additional technologies will be introduced according to the learning roadmap.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/mrmodi/data-analytics-practice.git
+git clone https://github.com/mrmodi/data-engineering-practice.git
 ```
 
 ### 2. Navigate to the Repository
 
 ```bash
-cd data-analytics-practice
+cd data-engineering-practice
 ```
 
 ### 3. Create a Virtual Environment
@@ -707,6 +746,8 @@ Refer to the individual project README files for detailed database configuration
 
 ## Running the Projects
 
+Start each example from the repository root with the virtual environment activated.
+
 ### Day 12 — PostgreSQL Practice
 
 ```powershell
@@ -734,7 +775,8 @@ The current main entry point performs actual database loading. Use the dry-run c
 From the repository root:
 
 ```bash
-python -m pytest src/customers_churn/tests -v
+cd src/customers_churn
+python -m pytest tests -v
 ```
 
 Refer to the individual project documentation for additional execution instructions.
@@ -826,6 +868,8 @@ This repository is continuously updated with new exercises, completed tasks, tec
 **Manan Modi**
 
 GitHub: [@mrmodi](https://github.com/mrmodi)
+
+Repository: [Data Engineering Practice](https://github.com/mrmodi/data-engineering-practice)
 
 **Career Focus:** Junior Data Engineer
 
